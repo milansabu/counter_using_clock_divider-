@@ -146,6 +146,8 @@ module tb_counter;
 endmodule
 ```
 # Output Waveform:
+<img width="1547" height="885" alt="Screenshot 2026-12-07 111330" src="https://github.com/user-attachments/assets/093e2d40-7315-4a8f-b5ac-8f1b65b30edd" />
+<img width="1615" height="488" alt="Screenshot 2026-12-07 111430" src="https://github.com/user-attachments/assets/9a91a6a3-9402-412a-afe6-376aaf4cd86c" />
 
 # Conclusion
 The 4-bit Up/Down Counter and MOD-10 Counter were successfully designed using Verilog HDL and verified through simulation in Vivado 2023.1. The clock divider was used to generate a slower clock suitable for FPGA implementation. The waveform analysis confirmed correct counting sequences in both up/down and MOD-10 modes.
